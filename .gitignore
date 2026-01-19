@@ -1,0 +1,13 @@
+# secrets
+config.json
+
+# build artifacts
+dist/
+*.exe
+*.blob
+*.cjs
+
+# node
+node_modules/
+npm-debug.log*
+'@ | Set-Content -Encoding UTF8 .gitignore

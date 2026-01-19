@@ -1,0 +1,29 @@
+{
+  "name": "discord-leave-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "setup": "./register.js",
+    "run": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg ."
+  },
+  "pkg": {
+    "targets": [
+      "node18-win-x64"
+    ],
+    "assets": [
+      "commands/**/*.js",
+      ".env"
+    ]
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2",
+    "postject": "^1.0.0-alpha.6"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
