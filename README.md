@@ -14,7 +14,7 @@ Windows用のexeで簡単に起動できます。
 
 最新の配布ファイルは **Releases** からダウンロードしてください：
 
-[Releasesページ](https://github.com/kiryu-prog/discord-leave-bot/releases)
+[Releasesページ](https://github.com/kiryu-prog/leave-bot/releases)
 
 - ファイル: `discord-leave-bot.exe`
 
