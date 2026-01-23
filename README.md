@@ -22,11 +22,16 @@ Windows用のexeで簡単に起動できます。
 
 ## 使い方
 
-1. **exe をダウンロード**  
-2. 初回起動時に **Bot Token** を入力（Discord Developer Portal で取得）  
-   - Token は絶対に他人に教えないでください  
-3. 起動後、Discordで `/leave_at` `/leave_cancel` が使用可能  
-4. BotがVCを抜けるまで exe ウィンドウは閉じないでください
+1. **exe をダウンロード**
+2. デスクトップにフォルダを新規作成してexeファイルを入れる(フォルダ名は何でも良い 例:leave-bot)
+3. powershellを開いて作成したフォルダまで移動する(cd 作成したフォルダのパス。※フォルダを右クリックするとパスをコピーできる)
+4. コマンド ./leave-bot.exe を入力
+5. 初回起動時に **Bot Token** と**Client.id**入力([Discord Developer Portal](https://discord.com/developers/docs/intro)で取得）※discord botは各自で作成
+   - Token は絶対に他人に教えないでください。
+7. コマンド ./leave-bot.exe register　を入力(discordにコマンド登録されるはず)
+8. 以降　leave-bot.exeを起動　powershell でコマンド ./leave-bot.exe を入力 or leave-bot.exeファイルをダブルクリック
+6. 起動後、Discordで `/leave_at` `/leave_after` `/leave_cancel` が使用可能  
+7. BotがVCを抜けるまで exe ウィンドウは閉じないでください
 
 ---
 
